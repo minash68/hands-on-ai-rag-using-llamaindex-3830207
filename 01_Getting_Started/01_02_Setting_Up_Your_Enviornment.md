@@ -17,7 +17,8 @@ conda create --name lil_llama_index python==3.10 python-dotenv
 Once the environment is created, activate it using the following command:
 
 ```
-conda activate lil_llama_index
+conda activate conda list
+
 ```
 
 ### Install Jupyter and JupyterLab
